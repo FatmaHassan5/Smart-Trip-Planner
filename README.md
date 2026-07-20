@@ -8,7 +8,7 @@ Built in collaboration with my teammate **Fatma Hassan**, with special thanks to
 
 ## 📸 Application Preview
 
-![Smart Trip Planner](Screenshots/overview.png)
+![Smart Trip Planner](Screenshots/overview.jpeg)
 
 ## 📱 Application Flow
 
